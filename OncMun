@@ -1,0 +1,85 @@
+\documentclass[11pt, a4paper]{article}
+
+% --- UNIVERSAL PREAMBLE BLOCK ---
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=2cm, right=2cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+
+% --- INSTITUTIONAL HEADER/FOOTER ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textbf{ROYAL VICTORIA HOSPITAL} \\ Prince Albert, SK}
+\fancyhead[R]{University of Saskatchewan \\ Dept. of Oncology}
+\fancyfoot[C]{\small 1200 24th St W, Prince Albert, SK S6V 4B2 | (306) 765-6000 \\ \textit{Training Record Case: CM-77-ESOPH}}
+\fancyfoot[R]{\thepage}
+
+\begin{document}
+
+\begin{center}
+    \LARGE \textbf{Clinical Dossier: Corey Munroe} \\
+    \large \textit{Sask Health (Training Only): 943 965 918}
+\end{center}
+
+\section*{Case Demographics}
+\begin{tabularx}{\textwidth}{l X l X}
+\textbf{Name:} & Corey Munroe & \textbf{DOB:} & July 3, 1977 (48Y) \\
+\textbf{POB:} & Ottawa, Ont. & \textbf{Phone:} & 587-991-0606 \\
+\textbf{NOK:} & Selden Laboucan (Spouse) & \textbf{NOK Phone:} & 780-977-9626 \\
+\end{tabularx}
+
+\vspace{0.5cm}
+\hrule
+
+\section*{Document A: Intake Summary (Oct 26, 2025)}
+\textbf{Chief Complaint:} 3-week progressive dysphagia, solid foods. \\
+\textbf{Clinical Context:} Patient father deceased July 2025 (Esophageal CA). Corey presents with severe health-related anxiety and mechanical obstruction symptoms. \\
+\textit{Assessing Clinician: Sarah Miller, RN (Intake)}
+
+\section*{Document B: Lab Results (Baseline Oct 27, 2025)}
+\begin{tabularx}{\textwidth}{l l l l X}
+\toprule
+\textbf{Test Name} & \textbf{Result} & \textbf{Units} & \textbf{Range} & \textbf{Flag} \\
+\midrule
+Hemoglobin & 142 & g/L & (135-175) & - \\
+WBC & 9.8 & x10$^9$/L & (4.0-11.0) & - \\
+ALT & 48 & U/L & (0-45) & \textbf{HIGH} \\
+LDH & 265 & U/L & (100-250) & \textbf{HIGH} \\
+\bottomrule
+\end{tabularx}
+\textit{Reviewing MD: Dr. Marcus Chen}
+
+\section*{Document C: Imaging Viewport - CT Thorax (Oct 27, 2025)}
+\textbf{Technical Note:} Scan 004, Axial Distal Esophagus. \\
+\textbf{Findings:} 4.2cm homogeneous mass, intramural. Fat planes with aorta and heart are preserved. No adenopathy. \\
+\textit{Radiologist: Dr. Marcus Chen | Technician: Derek Vancamp}
+
+\section*{Document F: Preliminary Pathology (Nov 4, 2025)}
+\textbf{Impression:} EUS-FNA demonstrates spindle cell proliferation with focal hypercellularity. Mitotic count $<1/50$ HPF. \\
+\textbf{Status:} \textbf{INCONCLUSIVE}. Differentiate Leiomyoma vs. GIST. \\
+\textit{Pathologist: Dr. Julian Thorne}
+
+\section*{Document J: Final Diagnostic Report (Dec 26, 2025 - TODAY)}
+\textbf{Specimen:} Distal Esophageal Core Biopsy (Dec 16). \\
+\textbf{Final Result:} \textbf{ALL CLEAR / BENIGN LEIOMYOMA}. \\
+\textbf{Immunohistochemistry:} CD117 (-), DOG1 (-), Desmin (+), SMA (+). \\
+\textit{Authorization: Dr. Julian Thorne | Dr. Marvin Shipman (Dept Head)}
+
+\section*{Document N: GP Discharge Letter (Dec 26, 2025)}
+\textbf{To:} Dr. H. Patel, Community Clinic. \\
+\textbf{Summary:} Corey Munroe is cleared from Oncology. Diagnosis is Benign Leiomyoma. Recommend return to regular diet. Refer to bereavement group for paternal loss management. \\
+\textit{Sgd: Dr. Marvin Shipman}
+
+\vfill
+\hrule
+\begin{center}
+    \small \textit{Saskatchewan Clinical Simulation Data | Case Closed Dec 26, 2025}
+\end{center}
+
+\end{document}
+
